@@ -39,7 +39,7 @@
                 source.connect(analyzer);
                 analyzer.connect(audioCtx.destination);
 
-                analyzer.fftSize = 32768;
+                analyzer.fftSize = 1024;
 
                 analyzer.smoothingTimeConstant = 0.1;
 
@@ -61,7 +61,10 @@
             
             for (let i = 0; i < data.length; i++) {
                 const height = (data[i] / 255) * canvas.height;
-                ctx.fillStyle = `hsl(${i / data.length * 800 + 800}, 80%, 70%)`;
+                ctx.fillStyle = "white";
+                ctx.shadowBlur = 90;
+                ctx.shadowColor = "black";
+                
                 ctx.fillRect(
                     i * barWidth,
                     canvas.height - height,
