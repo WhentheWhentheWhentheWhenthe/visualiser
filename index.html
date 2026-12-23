@@ -3,8 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <title>magic web visualiser for music</title>
+    <style>
+    </style>
 </head>
 <body>
+    <h1>welcome to the magical visualiser of music</h1>
+    <p>upload music with the browse button</p>
     <input type="file" id="file" accept="audio/*">
     <audio id="audio" controls></audio>
     <canvas id="canvas" width="800" height="300"></canvas>
@@ -59,7 +63,7 @@
                 ctx.fillRect(
                     i * barWidth,
                     canvas.height - height,
-                    barWidth - 1,
+                    barWidth - 0.5,
                     height
                 );
             }
